@@ -3,7 +3,7 @@
   "catalog_bytes": 95316,
   "catalog_nodes": 233,
   "catalog_serialization": "compact standard JSON, whitespace has no meaning",
-  "catalog_sha256": "135837c14f5e3f8bbe41c4a4d3eaea194cd23cf243beb0781e62998ce5d7b096",
+  "catalog_sha256": "2d0df9c2a5ad5ec6c3c9aa83e9bc5d0773e7df42079dd439f16ffc1879fdfc96",
   "claim": "Executed offline deterministic navigation and metadata validation only; no LLM correctness, kernel or physical-hardware evidence.",
   "context_plus_catalog_bytes": 226038,
   "correctness": {
@@ -15,7 +15,7 @@
   "coverage_review": "The actual test asserts required authority/lifetime IDs; a reviewer still judges semantic sufficiency. Unenrolled historical/docs domains remain staged.",
   "docs_baseline": {
     "documents": 114,
-    "utf8_bytes": 1226155
+    "utf8_bytes": 1226502
   },
   "estimate": "ceil UTF-8 bytes/4, not a tokenizer",
   "evidence_loading": "Receipts are linked, not loaded by context. Inspect their exact-source scope when the task audits execution; add their bytes to any end-to-end claim.",

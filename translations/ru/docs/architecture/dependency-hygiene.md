@@ -22,6 +22,8 @@ Production EL1/TCB допускает ровно `kolvrt-kernel → kernel-core`
 
 Dependabot проверяет GitHub Actions, Cargo и npm еженедельно по понедельникам в 06:00/06:15/06:30 Europe/Moscow, ставит тег dependencies и открывает не более пяти PR на ecosystem. Прямые Rust updates требуют пересмотра retention requirement; автоматический merge не настроен. Конфигурация начинает работать после интеграции в default branch.
 
+В декабре 2026 года обновлены зависимости: `serde_json` хостовых инструментов закреплён на 1.0.157 (RUSTSEC-2026-0649/0650), `curve25519-dalek` обновлён до 5.1.0 (RUSTSEC-2026-0620), отозванный `pin-project-lite` 0.2.17 заменён на 0.2.19. Эти изменения не добавляют зависимостей production EL1 и не ослабляют правила аудита. Исторические результаты относятся только к своим исходным версиям.
+
 ### Evidence и проверки
 
 Запустить `npm run check:dependencies` или `node scripts/dependency-audit.cjs check`. Последнюю команду запускать с `--supply-chain` после установки `cargo-deny` 0.19.9. Скрипт использует встроенные средства Node и существующие Cargo metadata; новая зависимость kernel или host crate не появляется. `npm run check` включает boundary/inventory/rejection tests. CI добавляет все четыре cargo-deny checks на push, PR и еженедельное обновление advisories.
