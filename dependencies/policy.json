@@ -13,9 +13,9 @@
       "reason_for_retention": "KEEP: reviewed signature implementation; do not replace cryptography with custom code. Reviewed consolidated dependency update for PRs #98/#100–#103; require host regressions, native dependency exclusion and supply-chain results before acceptance."
     },
     "migration-advisor/serde_json/normal": {
-      "requirement": "=1.0.145",
+      "requirement": "=1.0.157",
       "purpose": "Read and write machine-readable JSON contracts",
-      "reason_for_retention": "Existing schema/receipt format requires JSON; retained with pinned version."
+      "reason_for_retention": "Existing schema/receipt format requires JSON. Pin 1.0.157 to address RUSTSEC-2026-0649 and RUSTSEC-2026-0650 without changing the contract."
     },
     "migration-advisor/serde/normal": {
       "requirement": "=1.0.229",
@@ -43,9 +43,9 @@
       "reason_for_retention": "OS entropy supplies a 32-byte private Ed25519 seed via OsRng.fill_bytes; SigningKey::from_bytes replaces the rand_core-version-specific generator after ed25519-dalek 3 upgrade. No custom signature primitive or new entropy source."
     },
     "migration-workbench/serde_json/normal": {
-      "requirement": "=1.0.145",
+      "requirement": "=1.0.157",
       "purpose": "Read and write machine-readable JSON contracts",
-      "reason_for_retention": "Existing schema/receipt format requires JSON; retained with pinned version."
+      "reason_for_retention": "Existing schema/receipt format requires JSON. Pin 1.0.157 to address RUSTSEC-2026-0649 and RUSTSEC-2026-0650 without changing the contract."
     },
     "migration-workbench/serde/normal": {
       "requirement": "=1.0.229",
@@ -53,9 +53,9 @@
       "reason_for_retention": "Shared typed serialization used by existing artifact contracts; derive stays host-side. Reviewed consolidated dependency update for PRs #98/#100–#103; require host regressions, native dependency exclusion and supply-chain results before acceptance."
     },
     "native-state-models/serde_json/normal": {
-      "requirement": "=1.0.145",
+      "requirement": "=1.0.157",
       "purpose": "Read and write machine-readable JSON contracts",
-      "reason_for_retention": "Existing schema/receipt format requires JSON; retained with pinned version."
+      "reason_for_retention": "Existing schema/receipt format requires JSON. Pin 1.0.157 to address RUSTSEC-2026-0649 and RUSTSEC-2026-0650 without changing the contract."
     },
     "repository-checks/jsonschema/normal": {
       "requirement": "=0.58.4",
@@ -68,9 +68,9 @@
       "reason_for_retention": "Bounded documentation checks use established expression matching. Reviewed consolidated dependency update for PRs #98/#100–#103; require host regressions, native dependency exclusion and supply-chain results before acceptance."
     },
     "repository-checks/serde_json/normal": {
-      "requirement": "=1.0.145",
+      "requirement": "=1.0.157",
       "purpose": "Read and write machine-readable JSON contracts",
-      "reason_for_retention": "Existing schema/receipt format requires JSON; retained with pinned version."
+      "reason_for_retention": "Existing schema/receipt format requires JSON. Pin 1.0.157 to address RUSTSEC-2026-0649 and RUSTSEC-2026-0650 without changing the contract."
     },
     "repository-checks/serde/normal": {
       "requirement": "=1.0.229",
@@ -98,9 +98,9 @@
       "reason_for_retention": "Cryptographic digests require reviewed implementation; host/EL0 demo code only, never production EL1. Reviewed consolidated dependency update for PRs #98/#100–#103; require host regressions, native dependency exclusion and supply-chain results before acceptance."
     },
     "xtask/serde_json/normal": {
-      "requirement": "=1.0.145",
+      "requirement": "=1.0.157",
       "purpose": "Read and write machine-readable JSON contracts",
-      "reason_for_retention": "Existing schema/receipt format requires JSON; retained with pinned version."
+      "reason_for_retention": "Existing schema/receipt format requires JSON. Pin 1.0.157 to address RUSTSEC-2026-0649 and RUSTSEC-2026-0650 without changing the contract."
     },
     "xtask/serde/normal": {
       "requirement": "=1.0.229",

@@ -162,8 +162,8 @@
         "translation_sha256": "cee881f8177d4a077e55a0a5e6c651efad1add03612ef81bf9ac54e1401c0f3a"
       },
       "docs/architecture/dependency-hygiene.md": {
-        "source_sha256": "d1c1e83bc65844c2a39b38a240a9888c1c080a366a8dc6a46083a6dddfeb1220",
-        "translation_sha256": "90ec082b25c9f409ceb054dd094906f23cc61445de98ea06ada20f2b04d6c172"
+        "source_sha256": "ea01098b11f9a1f443da66f39285ba8e66c60d924f3a392cb9fa7f76853cfbf0",
+        "translation_sha256": "0aa8e3a447f9c8d1335b00ee6a212a5cb5a1325e1c219e5daebdd78805b4890d"
       },
       "docs/architecture/diagnostics.md": {
         "source_sha256": "3f44c453e11556806686aef3ac940cbb47bd700a9127ecb58beca08b41214383",

@@ -22,6 +22,8 @@ A dependency exception requires a separate accepted architectural decision: need
 
 Dependabot checks GitHub Actions, Cargo and npm weekly on Mondays at 06:00/06:15/06:30 Europe/Moscow, labels updates dependencies, and opens at most five PRs per ecosystem. Direct Rust updates require retention requirement review; automatic merge is not configured. Configuration becomes active after integration into the default branch.
 
+The December 2026 security refresh pins host `serde_json` to 1.0.157 (RUSTSEC-2026-0649/0650), resolves `curve25519-dalek` 5.1.0 (RUSTSEC-2026-0620), and replaces yanked `pin-project-lite` 0.2.17 with 0.2.19. These changes do not add production EL1 dependencies or relax audit policy. Historical receipts remain scoped to their original sources.
+
 ### Evidence and checks
 
 Run `npm run check:dependencies` or `node scripts/dependency-audit.cjs check`. Run the latter with `--supply-chain` after installing `cargo-deny` 0.19.9. The script uses Node built-ins and existing Cargo metadata; no kernel or host crate dependency is introduced. `npm run check` includes the boundary/inventory/rejection tests. CI adds all four cargo-deny checks on pushes, PRs and weekly advisory refreshes.
